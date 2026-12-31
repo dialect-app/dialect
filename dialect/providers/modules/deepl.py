@@ -72,7 +72,7 @@ class Provider(SoupProvider):
         if src_langs and dest_langs and isinstance(src_langs, list) and isinstance(dest_langs, list):
             for lang in src_langs:
                 self.add_lang(lang["language"], lang["name"], trans_dest=False)
-            for lang in src_langs:
+            for lang in dest_langs:
                 self.add_lang(lang["language"], lang["name"], trans_src=False)
 
     async def validate_api_key(self, key):
